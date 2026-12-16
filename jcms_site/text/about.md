@@ -2,7 +2,7 @@
 
 As one of the most active and respected music societies across the university, Jesus College Music Society exists to
 promote music-making of all kinds in the College. Alongside its orchestra, the Society runs a successful weekly
-recital series in the beautiful setting of our College Chapel as well as supporting a Saxophone Ensemble and chamber
+recital series in the beautiful setting of our College Chapel as well as supporting chamber
 ensembles throughout the College. We host several gigs in the College bar each term.  We are also behind the well-loved
 Chapel Sessions’ events -  “Blues and Chill” and “The Snowman”.
 
