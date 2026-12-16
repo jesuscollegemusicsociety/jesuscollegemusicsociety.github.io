@@ -20,8 +20,7 @@ mailto:jcms-recitals@jcsu.jesus.cam.ac.uk).
 
 JCMS hosts gigs several times a term, showcasing student bands and performers from across Cambridge. These take place in
 the Brewery Room throughout the year. If you are interested in performing, or using the sound system in the Brewery Room,
-please contact our [Gigs Managers](mailto:jcms-gigs@jcsu.jesus.cam.ac.uk), or apply to one of our available gig dates on our [Gigin
-page](https://www.giginmusic.com/venues/068c9e3d-0ff5-4409-9a91-0b7ca0fb3c82).
+please contact our [Gigs Managers](mailto:jcms-gigs@jcsu.jesus.cam.ac.uk).
 
 ## Chapel Sessions
 
@@ -33,14 +32,14 @@ one of our chapel sessions.
 
 ## Jesus Big Band
 
-Jesus College Big Band is relaunching this year, with weekly rehearsals to build up a varied repertoire. We aim to
+The Jesus College Big Band holds weekly rehearsals, building up a varied repertoire. We aim to
 bring together musicians from across the university with an interest in classic and modern Big Band music. If you are
 interested in getting involved, please contact our [Big Band Manager](mailto:jcms-bigband@jcsu.jesus.cam.ac.uk).
 We’d love to have you come along! 
 
 ## Jesus Saxophone Ensemble
 
-After a successful launch last year, the Jesus Saxophone Ensemble will continue to meet regularly for rehearsals and
+The Jesus Saxophone Ensemble meet regularly for rehearsals and
 perform termly under the direction of [Adrian Ifrim](mailto:ai411@cam.ac.uk).
 
 ## Jesus Guitar Ensemble
