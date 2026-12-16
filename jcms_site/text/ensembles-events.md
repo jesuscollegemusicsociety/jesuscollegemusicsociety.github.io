@@ -12,7 +12,7 @@ Manager](mailto:jcms-orch-manager@jcsu.jesus.cam.ac.uk) with any questions.
 ## Recitals
 
 JCMS holds a varied and popular recital series, with a range of performances coming from both Jesuans and further afield.
-These recitals take place in our chapel weekly on Saturday at 8pm during Michaelmas and Lent term, and we hold a week-long
+These recitals take place in our chapel twice a week on Wednesday at 1:15pm, and Saturday at 8pm during Michaelmas and Lent term, and we hold a week-long
 lunchtime recital series during May Week. If you are interested in performing, please contact our [Recitals Manager](
 mailto:jcms-recitals@jcsu.jesus.cam.ac.uk).
 
@@ -35,12 +35,7 @@ one of our chapel sessions.
 The Jesus College Big Band holds weekly rehearsals, building up a varied repertoire. We aim to
 bring together musicians from across the university with an interest in classic and modern Big Band music. If you are
 interested in getting involved, please contact our [Big Band Manager](mailto:jcms-bigband@jcsu.jesus.cam.ac.uk).
-We’d love to have you come along! 
-
-## Jesus Saxophone Ensemble
-
-The Jesus Saxophone Ensemble meet regularly for rehearsals and
-perform termly under the direction of [Adrian Ifrim](mailto:ai411@cam.ac.uk).
+We’d love to have you come along!
 
 ## Jesus Guitar Ensemble
 
