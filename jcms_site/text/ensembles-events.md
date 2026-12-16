@@ -32,10 +32,7 @@ one of our chapel sessions.
 
 ## Jesus Big Band
 
-The Jesus College Big Band holds weekly rehearsals, building up a varied repertoire. We aim to
-bring together musicians from across the university with an interest in classic and modern Big Band music. If you are
-interested in getting involved, please contact our [Big Band Manager](mailto:jcms-bigband@jcsu.jesus.cam.ac.uk).
-We’d love to have you come along!
+JCBB is an unauditioned big band running weekly rehearsals and open to everyone regardless of experience. We play a wide range of repertoire from classical big band charts to pop, performing frequently throughout the year. Email our [Big Band Manager](mailto:jcms-bigband@jcsu.jesus.cam.ac.uk) with any questions.
 
 ## Jesus Guitar Ensemble
 
@@ -43,3 +40,7 @@ Guitar ensemble is a friendly classical guitar group open to anyone at the unive
 and perform once a term in JCMS recitals. We usually play pieces around a Grade 3/4 difficulty, but have options for a range
 of experience levels. Please get in contact with [Sofia Monarchi](mailto:sm2796@cam.ac.uk) if you have any questions or are
 interested in joining.
+
+## JAMS
+
+Jesus Amateur Music Sessions meets on Tuesdays to provide a relaxed, welcoming space for anyone looking to jam in a low-pressure environment. Contact [JAMS](mailto:jcms-president@jcsu.jesus.cam.ac.uk) for more information.
